@@ -1,0 +1,35 @@
+{
+  "size": [1320, 2868],
+  "palette": {
+    "navy": "#16194A",
+    "ink": "#FFFFFF",
+    "mint": "#5CF2B5",
+    "sub": "#C9CDF2",
+    "glow": "#3B46B8"
+  },
+  "device": {
+    "frame": "~/.fastlane/frameit/latest/Apple iPhone 17 Pro Max Silver.png",
+    "frame_size": [1470, 3000],
+    "screen": [75, 66, 1320, 2868]
+  },
+  "normalize_time": "9:41",
+  "top_margin": 0.075,
+  "device_top": 0.215,
+  "device_bottom_margin": 0.030,
+  "screens": [
+    {"id": "01", "shot": "01_play", "bg": "navy", "ink": "ink", "accent": "mint", "device_max_width": 0.80},
+    {"id": "02", "shot": "02_ranking", "bg": "navy", "ink": "ink", "accent": "mint", "device_max_width": 0.80},
+    {"id": "03", "shot": "03_levels", "bg": "navy", "ink": "ink", "accent": "mint", "device_max_width": 0.80},
+    {"id": "04", "shot": "04_extra", "bg": "navy", "ink": "ink", "accent": "mint", "device_max_width": 0.80},
+    {"id": "05", "shot": "05_finished", "bg": "navy", "ink": "ink", "accent": "mint", "device_max_width": 0.80}
+  ],
+  "creative": {
+    "bg": "navy",
+    "glow": "glow",
+    "ink": "ink",
+    "accent": "mint",
+    "sub": "sub",
+    "header": {"shots": ["02", "01", "04"]},
+    "search": {"shots": ["01", "02"], "copy": "01"}
+  }
+}

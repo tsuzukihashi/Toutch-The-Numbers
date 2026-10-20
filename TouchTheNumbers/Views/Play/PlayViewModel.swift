@@ -18,8 +18,31 @@ class PlayViewModel: ObservableObject {
   }
 
   func onAppear() {
+    if SnapshotLaunch.isActive {
+      prepareSnapshot()
+      return
+    }
+
     startTime = .now
     numbers = (1...selectedLevel.maxNum).map { NumberModel(display: $0) }.shuffled()
+  }
+
+  /// ストア用スクショの途中・終わりの絵を作る（SnapshotLaunch）
+  private func prepareSnapshot() {
+    numbers = SnapshotLaunch.shuffledNumbers(level: selectedLevel)
+    let tapped = SnapshotLaunch.finished ? selectedLevel.maxNum : min(SnapshotLaunch.tappedCount, selectedLevel.maxNum)
+    for index in numbers.indices where numbers[index].display <= tapped {
+      numbers[index].isSelected = true
+    }
+    lastTappedNumber = .init(display: tapped)
+    if SnapshotLaunch.finished {
+      let start = Date.now
+      startTime = start
+      endTime = start.addingTimeInterval(6.4817)
+      finished = true
+    } else {
+      startTime = Date.now.addingTimeInterval(-4)
+    }
   }
 
   func createColumns(size: CGFloat) -> [GridItem] {
@@ -80,14 +103,9 @@ class PlayViewModel: ObservableObject {
 
   func convertDate() -> String? {
     guard let startTime, let endTime else { return nil }
+    // DateComponentsFormatter は秒未満を出せず「6」のように丸まるので、自己ベストと同じ書き方にする
     let time = endTime.timeIntervalSince(startTime)
-    
-    let dateFormatter = DateComponentsFormatter()
-
-    dateFormatter.unitsStyle = .positional
-    dateFormatter.allowedUnits = [.hour, .minute, .second, .nanosecond]
-
-    return dateFormatter.string(from: time)
+    return String(format: "%.4f", time)
   }
 
   func getDuration() -> Double? {

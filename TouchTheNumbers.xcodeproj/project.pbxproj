@@ -12,7 +12,6 @@
 		AA59808E2A4FC0C30053FF48 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = AA59808D2A4FC0C30053FF48 /* FirebaseAuth */; };
 		AA5980902A4FC0C30053FF48 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = AA59808F2A4FC0C30053FF48 /* FirebaseCrashlytics */; };
 		AA5980922A4FC0C30053FF48 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = AA5980912A4FC0C30053FF48 /* FirebaseFirestore */; };
-		AA5980942A4FC0C30053FF48 /* FirebaseFirestoreSwift in Frameworks */ = {isa = PBXBuildFile; productRef = AA5980932A4FC0C30053FF48 /* FirebaseFirestoreSwift */; };
 		AA5980962A4FC0DB0053FF48 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = AA5980952A4FC0DB0053FF48 /* GoogleService-Info.plist */; };
 		AA59809A2A4FC1940053FF48 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA5980992A4FC1940053FF48 /* AuthService.swift */; };
 		AA59809C2A4FC2630053FF48 /* StartViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA59809B2A4FC2630053FF48 /* StartViewModel.swift */; };
@@ -31,9 +30,25 @@
 		AA69298B2A4FB244000CC3E8 /* PlayViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA69298A2A4FB244000CC3E8 /* PlayViewModel.swift */; };
 		AA69298D2A4FB988000CC3E8 /* Level.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA69298C2A4FB988000CC3E8 /* Level.swift */; };
 		AA6929922A4FB9C5000CC3E8 /* StartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA6929912A4FB9C5000CC3E8 /* StartView.swift */; };
+		B15CFE730C881BBBF9D63FA7 /* StoreScreenshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0C3198469AC31C5B2046D94 /* StoreScreenshotTests.swift */; };
+		C97367685AA5238566F24DFC /* SnapshotLaunch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AFB4212510729797F321B17 /* SnapshotLaunch.swift */; };
+		F5894594E3694D55E79D47C3 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 61D0EE0EEB1E24C3FF0C10CE /* Foundation.framework */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		27CF464C505BD40BD9DB0598 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA69296E2A4FAC1D000CC3E8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA6929752A4FAC1D000CC3E8;
+			remoteInfo = TouchTheNumbers;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
+		4CF2901BAD01A59733EA2FE7 /* TouchTheNumbersUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TouchTheNumbersUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		61D0EE0EEB1E24C3FF0C10CE /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		7AFB4212510729797F321B17 /* SnapshotLaunch.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SnapshotLaunch.swift; sourceTree = "<group>"; };
 		AA5980952A4FC0DB0053FF48 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		AA5980992A4FC1940053FF48 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
 		AA59809B2A4FC2630053FF48 /* StartViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartViewModel.swift; sourceTree = "<group>"; };
@@ -54,15 +69,23 @@
 		AA69298A2A4FB244000CC3E8 /* PlayViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayViewModel.swift; sourceTree = "<group>"; };
 		AA69298C2A4FB988000CC3E8 /* Level.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Level.swift; sourceTree = "<group>"; };
 		AA6929912A4FB9C5000CC3E8 /* StartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartView.swift; sourceTree = "<group>"; };
+		E0C3198469AC31C5B2046D94 /* StoreScreenshotTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StoreScreenshotTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		44C6846D3A771409CFE2C4B0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F5894594E3694D55E79D47C3 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		AA6929732A4FAC1D000CC3E8 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				AA1E41FF2A52E6520029BA68 /* GoogleMobileAds in Frameworks */,
-				AA5980942A4FC0C30053FF48 /* FirebaseFirestoreSwift in Frameworks */,
 				AA5980902A4FC0C30053FF48 /* FirebaseCrashlytics in Frameworks */,
 				AA5980922A4FC0C30053FF48 /* FirebaseFirestore in Frameworks */,
 				AA59808C2A4FC0C30053FF48 /* FirebaseAnalytics in Frameworks */,
@@ -73,6 +96,32 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		2BD7F19F8DEE161FB603A0E1 /* Snapshot */ = {
+			isa = PBXGroup;
+			children = (
+				7AFB4212510729797F321B17 /* SnapshotLaunch.swift */,
+			);
+			name = Snapshot;
+			path = Snapshot;
+			sourceTree = "<group>";
+		};
+		4D1880756E31C1CABE4E832A /* TouchTheNumbersUITests */ = {
+			isa = PBXGroup;
+			children = (
+				E0C3198469AC31C5B2046D94 /* StoreScreenshotTests.swift */,
+			);
+			name = TouchTheNumbersUITests;
+			path = TouchTheNumbersUITests;
+			sourceTree = "<group>";
+		};
+		A6C369196D074E8261FB117D /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				61D0EE0EEB1E24C3FF0C10CE /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
 		AA5980982A4FC1870053FF48 /* Service */ = {
 			isa = PBXGroup;
 			children = (
@@ -104,6 +153,8 @@
 			children = (
 				AA6929782A4FAC1D000CC3E8 /* TouchTheNumbers */,
 				AA6929772A4FAC1D000CC3E8 /* Products */,
+				FC4B036A4D8F47115A022CF8 /* Frameworks */,
+				4D1880756E31C1CABE4E832A /* TouchTheNumbersUITests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -111,6 +162,7 @@
 			isa = PBXGroup;
 			children = (
 				AA6929762A4FAC1D000CC3E8 /* TouchTheNumbers.app */,
+				4CF2901BAD01A59733EA2FE7 /* TouchTheNumbersUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -128,6 +180,7 @@
 				AA5980952A4FC0DB0053FF48 /* GoogleService-Info.plist */,
 				AA5980A92A4FDE910053FF48 /* Caprasimo-Regular.ttf */,
 				AA69297F2A4FAC1E000CC3E8 /* Preview Content */,
+				2BD7F19F8DEE161FB603A0E1 /* Snapshot */,
 			);
 			path = TouchTheNumbers;
 			sourceTree = "<group>";
@@ -179,9 +232,35 @@
 			path = Start;
 			sourceTree = "<group>";
 		};
+		FC4B036A4D8F47115A022CF8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A6C369196D074E8261FB117D /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		202F37A0BB7FA86E0A64DD6B /* TouchTheNumbersUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CEF22B06212994144395E3E8 /* Build configuration list for PBXNativeTarget "TouchTheNumbersUITests" */;
+			buildPhases = (
+				158192BF2419E1BDBFD4A27D /* Sources */,
+				44C6846D3A771409CFE2C4B0 /* Frameworks */,
+				36722ECD8EB0BD23DEF2DC25 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				324F5C0EB48FB32C648A450B /* PBXTargetDependency */,
+			);
+			name = TouchTheNumbersUITests;
+			productName = TouchTheNumbersUITests;
+			productReference = 4CF2901BAD01A59733EA2FE7 /* TouchTheNumbersUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		AA6929752A4FAC1D000CC3E8 /* TouchTheNumbers */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = AA6929842A4FAC1E000CC3E8 /* Build configuration list for PBXNativeTarget "TouchTheNumbers" */;
@@ -200,7 +279,6 @@
 				AA59808D2A4FC0C30053FF48 /* FirebaseAuth */,
 				AA59808F2A4FC0C30053FF48 /* FirebaseCrashlytics */,
 				AA5980912A4FC0C30053FF48 /* FirebaseFirestore */,
-				AA5980932A4FC0C30053FF48 /* FirebaseFirestoreSwift */,
 				AA1E41FE2A52E6520029BA68 /* GoogleMobileAds */,
 			);
 			productName = TouchTheNumbers;
@@ -240,11 +318,19 @@
 			projectRoot = "";
 			targets = (
 				AA6929752A4FAC1D000CC3E8 /* TouchTheNumbers */,
+				202F37A0BB7FA86E0A64DD6B /* TouchTheNumbersUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		36722ECD8EB0BD23DEF2DC25 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		AA6929742A4FAC1D000CC3E8 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -259,6 +345,14 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		158192BF2419E1BDBFD4A27D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B15CFE730C881BBBF9D63FA7 /* StoreScreenshotTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		AA6929722A4FAC1D000CC3E8 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -277,12 +371,61 @@
 				AA59809A2A4FC1940053FF48 /* AuthService.swift in Sources */,
 				AA5980AE2A4FDEDA0053FF48 /* FontExt.swift in Sources */,
 				AA5980A52A4FD5B10053FF48 /* RankingViewModel.swift in Sources */,
+				C97367685AA5238566F24DFC /* SnapshotLaunch.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		324F5C0EB48FB32C648A450B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = TouchTheNumbers;
+			target = AA6929752A4FAC1D000CC3E8 /* TouchTheNumbers */;
+			targetProxy = 27CF464C505BD40BD9DB0598 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		4F9A2FBC2CE35E428D1EEF24 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = A93B2TPWBT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tsuzuki817.TouchTheNumbersUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TouchTheNumbers;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		560A893E7D46E1AFF31C9E82 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = A93B2TPWBT;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tsuzuki817.TouchTheNumbersUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TouchTheNumbers;
+			};
+			name = Debug;
+		};
 		AA6929822A4FAC1E000CC3E8 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -408,7 +551,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_ASSET_PATHS = "\"TouchTheNumbers/Preview Content\"";
 				DEVELOPMENT_TEAM = A93B2TPWBT;
 				ENABLE_PREVIEWS = YES;
@@ -426,7 +569,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.2;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tsuzuki817.TouchTheNumbers;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -441,7 +584,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 5;
 				DEVELOPMENT_ASSET_PATHS = "\"TouchTheNumbers/Preview Content\"";
 				DEVELOPMENT_TEAM = A93B2TPWBT;
 				ENABLE_PREVIEWS = YES;
@@ -459,7 +602,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.2;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tsuzuki817.TouchTheNumbers;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -489,6 +632,15 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		CEF22B06212994144395E3E8 /* Build configuration list for PBXNativeTarget "TouchTheNumbersUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4F9A2FBC2CE35E428D1EEF24 /* Release */,
+				560A893E7D46E1AFF31C9E82 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
@@ -497,7 +649,7 @@
 			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 10.7.0;
+				minimumVersion = 13.11.0;
 			};
 		};
 		AA59808A2A4FC0C30053FF48 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
@@ -505,7 +657,7 @@
 			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 10.11.0;
+				minimumVersion = 13.0.1;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
@@ -535,11 +687,6 @@
 			isa = XCSwiftPackageProductDependency;
 			package = AA59808A2A4FC0C30053FF48 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseFirestore;
-		};
-		AA5980932A4FC0C30053FF48 /* FirebaseFirestoreSwift */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = AA59808A2A4FC0C30053FF48 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = FirebaseFirestoreSwift;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

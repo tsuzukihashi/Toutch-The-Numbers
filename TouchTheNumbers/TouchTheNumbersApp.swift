@@ -12,6 +12,7 @@ struct TouchTheNumbersApp: App {
     WindowGroup {
       StartView()
         .onReceive(NotificationCenter.default.publisher(for: UIApplication.didBecomeActiveNotification)) { _ in
+          guard !SnapshotLaunch.isActive else { return }
           ATTrackingManager.requestTrackingAuthorization(completionHandler: { status in
 
           })

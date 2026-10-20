@@ -3,6 +3,7 @@ import SwiftUI
 struct PlayView: View {
   @StateObject var viewModel: PlayViewModel
   @Environment(\.dismiss) var dismiss
+  @Environment(\.horizontalSizeClass) private var horizontalSizeClass
 
   init(viewModel: PlayViewModel) {
     self._viewModel = StateObject(wrappedValue: viewModel)
@@ -18,13 +19,15 @@ struct PlayView: View {
         Text(startTime, style: .timer)
       }
     }
-    .font(.title)
+    .font(horizontalSizeClass == .regular ? .largeTitle : .title)
     .fontWeight(.bold)
   }
 
   @ViewBuilder
   func main(proxy: GeometryProxy) -> some View {
-    let size = proxy.size.width * viewModel.getWidthPercent()
+    // 横向き・見開きでは幅で決めると盤が縦にはみ出すので、短いほうの辺で決める
+    let side = min(proxy.size.width, proxy.size.height * 0.7)
+    let size = side * viewModel.getWidthPercent()
 
     LazyVGrid(
       columns: viewModel.createColumns(size: size),
@@ -33,8 +36,9 @@ struct PlayView: View {
           ZStack {
             RoundedRectangle(cornerRadius: 8)
               .foregroundColor((viewModel.getTargetNumber(num: num)?.isSelected == true) ? .secondary : .red)
+            // 盤の大きさは端末で変わるので、数字もマスの大きさに合わせる
             Text("\(num.display)")
-              .font(viewModel.selectedLevel == .extra ? .headline : .title)
+              .font(.system(size: size * 0.42))
               .bold()
               .foregroundColor(.white)
           }

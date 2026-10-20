@@ -1,0 +1,83 @@
+{
+  "size": [
+    2853,
+    2007
+  ],
+  "palette": {
+    "navy": "#16194A",
+    "ink": "#FFFFFF",
+    "mint": "#5CF2B5",
+    "sub": "#C9CDF2",
+    "glow": "#3B46B8"
+  },
+  "device": {
+    "screen": [
+      0,
+      0,
+      2853,
+      2007
+    ]
+  },
+  "top_margin": 0.035,
+  "device_top": 0.215,
+  "device_bottom_margin": 0.03,
+  "screens": [
+    {
+      "id": "01",
+      "shot": "01_play",
+      "bg": "navy",
+      "ink": "ink",
+      "accent": "mint",
+      "device_max_width": 0.84,
+      "head_size": 0.046,
+      "sub_size": 0.017,
+      "shot_style": "card"
+    },
+    {
+      "id": "02",
+      "shot": "02_ranking",
+      "bg": "navy",
+      "ink": "ink",
+      "accent": "mint",
+      "device_max_width": 0.84,
+      "head_size": 0.046,
+      "sub_size": 0.017,
+      "shot_style": "card"
+    },
+    {
+      "id": "03",
+      "shot": "03_levels",
+      "bg": "navy",
+      "ink": "ink",
+      "accent": "mint",
+      "device_max_width": 0.84,
+      "head_size": 0.046,
+      "sub_size": 0.017,
+      "shot_style": "card"
+    },
+    {
+      "id": "04",
+      "shot": "04_extra",
+      "bg": "navy",
+      "ink": "ink",
+      "accent": "mint",
+      "device_max_width": 0.84,
+      "head_size": 0.046,
+      "sub_size": 0.017,
+      "shot_style": "card"
+    },
+    {
+      "id": "05",
+      "shot": "05_finished",
+      "bg": "navy",
+      "ink": "ink",
+      "accent": "mint",
+      "device_max_width": 0.84,
+      "head_size": 0.046,
+      "sub_size": 0.017,
+      "shot_style": "card"
+    }
+  ],
+  "text_gap": 0.015,
+  "join_head": true
+}

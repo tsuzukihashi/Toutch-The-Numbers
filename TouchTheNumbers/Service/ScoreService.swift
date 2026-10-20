@@ -1,5 +1,4 @@
 import FirebaseFirestore
-import FirebaseFirestoreSwift
 
 actor ScoreService {
   static let shared: ScoreService = .init()

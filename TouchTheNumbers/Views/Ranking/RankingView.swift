@@ -3,12 +3,18 @@ import SwiftUI
 struct RankingView: View {
   @StateObject var viewModel: RankingViewModel = .init()
   @Environment(\.dismiss) var dismiss
+  @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+
+  /// iPad では一覧の行を大きくする
+  private var isRegular: Bool {
+    horizontalSizeClass == .regular
+  }
 
   var body: some View {
     ScrollView {
       VStack {
         Text("みんなのランキング")
-          .font(.title)
+          .font(isRegular ? .largeTitle : .title)
           .fontWeight(.bold)
 
         Picker("Level", selection: $viewModel.selectedLevel) {
@@ -42,14 +48,14 @@ struct RankingView: View {
               Image(score.iconType.rawValue)
                 .resizable()
                 .scaledToFit()
-                .frame(width: 44, height: 44)
+                .frame(width: isRegular ? 64 : 44, height: isRegular ? 64 : 44)
                 .clipShape(Circle())
               VStack(alignment: .leading) {
-                Text("\(score.time)")
-                  .font(.title)
+                Text(String(format: "%.4f", score.time))
+                  .font(isRegular ? .largeTitle : .title)
                   .bold()
                 Text("@" + score.uid.prefix(6))
-                  .font(.caption)
+                  .font(isRegular ? .body : .caption)
                   .foregroundColor(.secondary)
               }
 
@@ -58,7 +64,7 @@ struct RankingView: View {
               VStack {
                 HStack(spacing: 4) {
                   Text(String((viewModel.scores.firstIndex(where: { $0.id == score.id }) ?? 0) + 1))
-                    .font(.caprasimo(size: 24))
+                    .font(.caprasimo(size: isRegular ? 36 : 24))
                     .bold()
                   Text("位")
                     .font(.headline)
@@ -75,6 +81,8 @@ struct RankingView: View {
         }
       }
       .padding(32)
+      .frame(maxWidth: 720)
+      .frame(maxWidth: .infinity)
       .task {
         await viewModel.fetchScore()
       }

@@ -1,0 +1,86 @@
+{
+  "size": [
+    2064,
+    2752
+  ],
+  "palette": {
+    "navy": "#16194A",
+    "ink": "#FFFFFF",
+    "mint": "#5CF2B5",
+    "sub": "#C9CDF2",
+    "glow": "#3B46B8"
+  },
+  "device": {
+    "frame": "~/.fastlane/frameit/latest/Apple iPad Pro (12.9-inch) (4th generation) Silver.png",
+    "frame_size": [
+      2245,
+      2930
+    ],
+    "screen": [
+      96,
+      102,
+      2064,
+      2752
+    ]
+  },
+  "top_margin": 0.045,
+  "device_top": 0.225,
+  "device_bottom_margin": 0.035,
+  "screens": [
+    {
+      "id": "01",
+      "shot": "01_play",
+      "bg": "navy",
+      "ink": "ink",
+      "accent": "mint",
+      "device_max_width": 0.82,
+      "head_size": 0.066,
+      "sub_size": 0.026
+    },
+    {
+      "id": "02",
+      "shot": "02_ranking",
+      "bg": "navy",
+      "ink": "ink",
+      "accent": "mint",
+      "device_max_width": 0.82,
+      "head_size": 0.066,
+      "sub_size": 0.026
+    },
+    {
+      "id": "03",
+      "shot": "03_levels",
+      "bg": "navy",
+      "ink": "ink",
+      "accent": "mint",
+      "device_max_width": 0.82,
+      "head_size": 0.066,
+      "sub_size": 0.026
+    },
+    {
+      "id": "04",
+      "shot": "04_extra",
+      "bg": "navy",
+      "ink": "ink",
+      "accent": "mint",
+      "device_max_width": 0.82,
+      "head_size": 0.066,
+      "sub_size": 0.026
+    },
+    {
+      "id": "05",
+      "shot": "05_finished",
+      "bg": "navy",
+      "ink": "ink",
+      "accent": "mint",
+      "device_max_width": 0.82,
+      "head_size": 0.066,
+      "sub_size": 0.026
+    }
+  ],
+  "clean_status_bar": {
+    "bar": 78,
+    "keep": 1,
+    "scan_w": 1000
+  }
+}

@@ -6,12 +6,20 @@ struct StartView: View {
   @State var selectedLevel: Level?
 
   @StateObject var viewModel: StartViewModel = .init()
+  @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+  @State private var screenHeight: CGFloat = 0
+
+  /// iPad の広い画面では、文字とボタンを大きくする（小さいまま真ん中に浮かない）。
+  /// 折りたたみの見開きは横に広くても縦が足りないので、高さがあるときだけ
+  private var isRegular: Bool {
+    horizontalSizeClass == .regular && screenHeight >= 900
+  }
 
   var body: some View {
     VStack(spacing: 32) {
       VStack {
-        Text("Toutch\nThe Numbers")
-          .font(.caprasimo(size: 48))
+        Text("Touch\nThe Numbers")
+          .font(.caprasimo(size: isRegular ? 80 : 48))
           .multilineTextAlignment(.center)
           .bold()
 
@@ -21,7 +29,7 @@ struct StartView: View {
             Text(uid.prefix(6))
           }
         }
-        .font(.caption)
+        .font(isRegular ? .body : .caption)
         .foregroundColor(.secondary)
       }
 
@@ -35,8 +43,8 @@ struct StartView: View {
               Text(level.title)
                 .frame(maxWidth: .infinity)
                 .bold()
-                .font(.headline)
-                .padding(8)
+                .font(isRegular ? .title2 : .headline)
+                .padding(isRegular ? 16 : 8)
             })
             .buttonStyle(.borderedProminent)
             .tint(level.color)
@@ -49,13 +57,21 @@ struct StartView: View {
                 Text("???")
               }
             }
+            .font(isRegular ? .title3 : .body)
             .foregroundColor(.secondary)
           }
           .padding(.horizontal, 32)
         }
       }
+      .frame(maxWidth: isRegular ? 720 : 560)
     }
     .padding(.vertical, 32)
+    .frame(maxWidth: .infinity, maxHeight: .infinity)
+    .onGeometryChange(for: CGFloat.self) { proxy in
+      proxy.size.height
+    } action: { height in
+      screenHeight = height
+    }
     .safeAreaInset(edge: .bottom, content: {
       Button(action: {
         showRankingView = true
@@ -75,10 +91,29 @@ struct StartView: View {
       PlayView(viewModel: .init(selectedLevel: level, oldScore: viewModel.scores.first(where: { $0.level == level })))
     })
     .sheet(isPresented: $showRankingView, content: {
-      RankingView()
+      if #available(iOS 18.0, *) {
+        // iPad の既定のフォームシートだと、縦長の一覧が小さな箱に潰れる
+        RankingView()
+          .presentationSizing(.page)
+      } else {
+        RankingView()
+      }
     })
     .task {
       await viewModel.onAppear()
+      openSnapshotScreen()
+    }
+  }
+
+  /// ストア用スクショで目的の画面を直接開く（SnapshotLaunch）
+  private func openSnapshotScreen() {
+    switch SnapshotLaunch.screen {
+    case "play":
+      selectedLevel = SnapshotLaunch.level ?? .normal
+    case "ranking":
+      showRankingView = true
+    default:
+      break
     }
   }
 }

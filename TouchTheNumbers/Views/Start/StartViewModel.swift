@@ -8,6 +8,12 @@ class StartViewModel: ObservableObject {
   private let scoreService: ScoreService = .shared
 
   func onAppear() async {
+    if SnapshotLaunch.isActive {
+      await updateScore(SnapshotLaunch.myScores)
+      await updateUID(SnapshotLaunch.userID)
+      return
+    }
+
     if await authService.isLogin {
       do {
         let value = try await scoreService.fetchMyScores()
