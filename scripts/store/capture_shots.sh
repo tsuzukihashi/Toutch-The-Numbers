@@ -62,7 +62,7 @@ for device in "$@"; do
   result="$DD/shots-${device}.xcresult"
   rm -rf "$result"
   xcodebuild test-without-building -xctestrun "$XCTESTRUN" \
-    -destination "platform=iOS Simulator,id=$udid" \
+    -destination "platform=iOS Simulator,id=$udid" -parallel-testing-enabled NO \
     -only-testing:TouchTheNumbersUITests/StoreScreenshotTests/testStoreScreenshots \
     -resultBundlePath "$result" > "$DD-test-${device}.log" 2>&1
   code=$?
