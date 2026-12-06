@@ -1,0 +1,41 @@
+{
+  "sourceLanguage": "ja",
+  "strings": {
+    "NSUserTrackingUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used to measure ad performance and optimize the ads shown."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se usa para medir el rendimiento de los anuncios y optimizarlos."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "広告効果計測や広告の最適化のために利用します"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "광고 효과 측정과 광고 최적화에 사용됩니다."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用于衡量广告效果并优化广告展示。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

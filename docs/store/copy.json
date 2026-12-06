@@ -1,14 +1,212 @@
 {
-  "ja": {
-    "01": {"head": ["1から順に、", "最速でタッチ"], "accent_line": 1,
-           "sub": "ばらばらの数字を探して押すだけ"},
-    "02": {"head": ["全国のライバルと", "タイムで勝負"], "accent_line": 1,
-           "sub": "クリアした記録がランキングに載る"},
-    "03": {"head": ["3×3から7×7まで", "4つのむずかしさ"], "accent_line": 1,
-           "sub": "かんたん・ふつう・むずかしい・おに"},
-    "04": {"head": ["おには49マス", "目が追いつく？"], "accent_line": 1,
-           "sub": "いちばん手ごわい上級者向け"},
-    "05": {"head": ["自己ベストを", "0.0001秒まで記録"], "accent_line": 1,
-           "sub": "速くなるたびにタイムが塗り替わる"}
+ "ja": {
+  "01": {
+   "head": [
+    "1から順に、",
+    "最速でタッチ"
+   ],
+   "accent_line": 1,
+   "sub": "ばらばらの数字を探して押すだけ"
+  },
+  "02": {
+   "head": [
+    "全国のライバルと",
+    "タイムで勝負"
+   ],
+   "accent_line": 1,
+   "sub": "クリアした記録がランキングに載る"
+  },
+  "03": {
+   "head": [
+    "3×3から7×7まで",
+    "4つのむずかしさ"
+   ],
+   "accent_line": 1,
+   "sub": "かんたん・ふつう・むずかしい・おに"
+  },
+  "04": {
+   "head": [
+    "おには49マス",
+    "目が追いつく？"
+   ],
+   "accent_line": 1,
+   "sub": "いちばん手ごわい上級者向け"
+  },
+  "05": {
+   "head": [
+    "自己ベストを",
+    "0.0001秒まで記録"
+   ],
+   "accent_line": 1,
+   "sub": "速くなるたびにタイムが塗り替わる"
   }
+ },
+ "en-US": {
+  "01": {
+   "head": [
+    "Tap 1, 2, 3...",
+    "as fast as you can"
+   ],
+   "accent_line": 1,
+   "sub": "Find the scattered numbers and tap them"
+  },
+  "02": {
+   "head": [
+    "Race rivals",
+    "worldwide on time"
+   ],
+   "accent_line": 1,
+   "sub": "Your clear time goes on the ranking"
+  },
+  "03": {
+   "head": [
+    "From 3x3 to 7x7",
+    "four difficulty levels"
+   ],
+   "accent_line": 1,
+   "sub": "Easy, Normal, Hard and Demon"
+  },
+  "04": {
+   "head": [
+    "Demon has 49 tiles",
+    "can your eyes keep up?"
+   ],
+   "accent_line": 1,
+   "sub": "For the toughest challengers"
+  },
+  "05": {
+   "head": [
+    "Track your best",
+    "down to 0.0001 sec"
+   ],
+   "accent_line": 1,
+   "sub": "Your time updates as you get faster"
+  }
+ },
+ "zh-Hans": {
+  "01": {
+   "head": [
+    "从 1 开始按顺序",
+    "以最快速度点击"
+   ],
+   "accent_line": 1,
+   "sub": "找出散乱的数字，依次点击"
+  },
+  "02": {
+   "head": [
+    "和全球玩家",
+    "比拼用时"
+   ],
+   "accent_line": 1,
+   "sub": "通关成绩会登上排行榜"
+  },
+  "03": {
+   "head": [
+    "从 3×3 到 7×7",
+    "四种难度"
+   ],
+   "accent_line": 1,
+   "sub": "简单・普通・困难・魔鬼"
+  },
+  "04": {
+   "head": [
+    "魔鬼级有 49 格",
+    "你的眼睛跟得上吗？"
+   ],
+   "accent_line": 1,
+   "sub": "专为高手准备的挑战"
+  },
+  "05": {
+   "head": [
+    "个人最佳",
+    "精确到 0.0001 秒"
+   ],
+   "accent_line": 1,
+   "sub": "越来越快，成绩不断刷新"
+  }
+ },
+ "ko": {
+  "01": {
+   "head": [
+    "1부터 순서대로",
+    "가장 빠르게 터치"
+   ],
+   "accent_line": 1,
+   "sub": "흩어진 숫자를 찾아 누르기만 하면 돼요"
+  },
+  "02": {
+   "head": [
+    "전 세계 라이벌과",
+    "기록으로 승부"
+   ],
+   "accent_line": 1,
+   "sub": "클리어 기록이 랭킹에 올라가요"
+  },
+  "03": {
+   "head": [
+    "3×3부터 7×7까지",
+    "4가지 난이도"
+   ],
+   "accent_line": 1,
+   "sub": "쉬움・보통・어려움・악마"
+  },
+  "04": {
+   "head": [
+    "악마는 49칸",
+    "눈이 따라갈까?"
+   ],
+   "accent_line": 1,
+   "sub": "가장 까다로운 상급자용"
+  },
+  "05": {
+   "head": [
+    "자기 최고 기록을",
+    "0.0001초까지 기록"
+   ],
+   "accent_line": 1,
+   "sub": "빨라질수록 기록이 갱신돼요"
+  }
+ },
+ "es-MX": {
+  "01": {
+   "head": [
+    "Toca del 1 en adelante",
+    "lo más rápido posible"
+   ],
+   "accent_line": 1,
+   "sub": "Busca los números y tócalos en orden"
+  },
+  "02": {
+   "head": [
+    "Compite en tiempo",
+    "con rivales de todo el mundo"
+   ],
+   "accent_line": 1,
+   "sub": "Tu marca entra al ranking"
+  },
+  "03": {
+   "head": [
+    "De 3x3 a 7x7",
+    "cuatro niveles de dificultad"
+   ],
+   "accent_line": 1,
+   "sub": "Fácil, Normal, Difícil y Demonio"
+  },
+  "04": {
+   "head": [
+    "Demonio: 49 casillas",
+    "¿te alcanzan los ojos?"
+   ],
+   "accent_line": 1,
+   "sub": "Para los jugadores más expertos"
+  },
+  "05": {
+   "head": [
+    "Tu mejor marca",
+    "hasta 0.0001 s"
+   ],
+   "accent_line": 1,
+   "sub": "Tu tiempo se actualiza al mejorar"
+  }
+ }
 }

@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		21BAA5FC77F252990E0F69E8 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 2A5467380F18DB837637B390 /* InfoPlist.xcstrings */; };
+		78BB949DB46F1A4418B13412 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 2CE69A2876C8E47CB92E6FCB /* Localizable.xcstrings */; };
 		AA1E41FF2A52E6520029BA68 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = AA1E41FE2A52E6520029BA68 /* GoogleMobileAds */; };
 		AA59808C2A4FC0C30053FF48 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = AA59808B2A4FC0C30053FF48 /* FirebaseAnalytics */; };
 		AA59808E2A4FC0C30053FF48 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = AA59808D2A4FC0C30053FF48 /* FirebaseAuth */; };
@@ -46,6 +48,8 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		2A5467380F18DB837637B390 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		2CE69A2876C8E47CB92E6FCB /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		4CF2901BAD01A59733EA2FE7 /* TouchTheNumbersUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TouchTheNumbersUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		61D0EE0EEB1E24C3FF0C10CE /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		7AFB4212510729797F321B17 /* SnapshotLaunch.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SnapshotLaunch.swift; sourceTree = "<group>"; };
@@ -181,6 +185,8 @@
 				AA5980A92A4FDE910053FF48 /* Caprasimo-Regular.ttf */,
 				AA69297F2A4FAC1E000CC3E8 /* Preview Content */,
 				2BD7F19F8DEE161FB603A0E1 /* Snapshot */,
+				2CE69A2876C8E47CB92E6FCB /* Localizable.xcstrings */,
+				2A5467380F18DB837637B390 /* InfoPlist.xcstrings */,
 			);
 			path = TouchTheNumbers;
 			sourceTree = "<group>";
@@ -307,6 +313,10 @@
 			knownRegions = (
 				en,
 				Base,
+				ja,
+				"zh-Hans",
+				ko,
+				es,
 			);
 			mainGroup = AA69296D2A4FAC1D000CC3E8;
 			packageReferences = (
@@ -339,6 +349,8 @@
 				AA69297E2A4FAC1E000CC3E8 /* Assets.xcassets in Resources */,
 				AA5980962A4FC0DB0053FF48 /* GoogleService-Info.plist in Resources */,
 				AA5980AA2A4FDE910053FF48 /* Caprasimo-Regular.ttf in Resources */,
+				78BB949DB46F1A4418B13412 /* Localizable.xcstrings in Resources */,
+				21BAA5FC77F252990E0F69E8 /* InfoPlist.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -396,7 +408,7 @@
 				DEVELOPMENT_TEAM = A93B2TPWBT;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.0.2;
+				MARKETING_VERSION = 1.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tsuzuki817.TouchTheNumbersUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -416,7 +428,7 @@
 				DEVELOPMENT_TEAM = A93B2TPWBT;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.0.2;
+				MARKETING_VERSION = 1.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tsuzuki817.TouchTheNumbersUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -569,7 +581,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.2;
+				MARKETING_VERSION = 1.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tsuzuki817.TouchTheNumbers;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -602,7 +614,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.2;
+				MARKETING_VERSION = 1.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tsuzuki817.TouchTheNumbers;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;

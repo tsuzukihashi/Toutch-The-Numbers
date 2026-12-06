@@ -14,13 +14,13 @@ enum Level: String, CaseIterable, Identifiable, Codable {
   var title: String {
     switch self {
     case .easy:
-      return "かんたん"
+      return String(localized: "かんたん")
     case .normal:
-      return "ふつう"
+      return String(localized: "ふつう")
     case .hard:
-      return "むずかしい"
+      return String(localized: "むずかしい")
     case .extra:
-      return "おに"
+      return String(localized: "おに")
     }
   }
 

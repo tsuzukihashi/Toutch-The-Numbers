@@ -70,7 +70,7 @@ struct PlayView: View {
           }
           dismiss()
         } label: {
-          Text(viewModel.finished ? "DONE" : "CLOSE")
+          Text(viewModel.finished ? LocalizedStringKey("DONE") : LocalizedStringKey("CLOSE"))
             .font(.caprasimo(size: 32))
             .padding()
         }
